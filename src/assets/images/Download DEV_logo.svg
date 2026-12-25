@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1248 1248" width="1248" height="1248" role="img" aria-label="DEV logo">
+ <rect x="4" y="4" width="1240" height="1240" rx="285" fill="#071126" stroke="#292c32" stroke-width="9"/>
+ <path d="M260 450 L448 598 L240 774" fill="none" stroke="#1260fa" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M327 827 L445 725 L634 725 L634 835 L327 835 Q315 835 327 827Z" fill="#04c9dc"/>
+ <circle cx="635" cy="780" r="55" fill="#8000f5"/>
+ <text x="551" y="691" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="270" font-weight="800" letter-spacing="-8">DEV</text>
+</svg>
