@@ -1,6 +1,7 @@
 <?php
 if (isset($_GET["Controller_ID"])) {
     switch ($_GET["Controller_ID"]) {
+        //Pages
         case "1":
             require_once("pages/Dashboard.php");
             break;
@@ -28,5 +29,13 @@ if (isset($_GET["Controller_ID"])) {
         case "9":
             require_once("pages/Sitting.php");
             break;
+
+        // //Login
+        // case "Signup":
+        //     require_once("");
+        //     break;
+        // case "Signin":
+        //     require_once("");
+        //     break;
     }
 }
